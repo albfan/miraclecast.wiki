@@ -29,7 +29,7 @@ You have a series of options to build miraclecast. Each one is feature complete 
     $ cd build
     $ cmake -DCMAKE_INSTALL_PREFIX=/usr .. 
     $ make
-    $ make install
+    $ make install  # May require `sudo`: `sudo make install`
 
 ### meson:
 
