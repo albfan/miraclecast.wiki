@@ -1,6 +1,16 @@
 # Building miraclecast
 
-## Build systems
+## 1. Install Dependencies:
+
+### For Ubuntu 18.04, assuming you're using the `cmake` build option below
+sudo apt install cmake libglib2.0-dev libudev-dev libsystemd-dev libreadline-dev check 
+
+References:
+
+1. No package `glib-2.0` found - https://unix.stackexchange.com/questions/182156/gentoo-no-package-glib-2-0-found/303618#303618
+1. To fix this error: "cmake Could NOT find Readline (missing: READLINE_INCLUDE_DIR READLINE_LIBRARY)" - https://github.com/turtlecoin/turtlecoin/issues/335#issuecomment-402544461
+
+## 2. Build. Here are your build system options:
 You have a series of options to build miraclecast. Each one is feature complete so as you will:
 
 ### autotools:
