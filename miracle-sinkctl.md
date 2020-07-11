@@ -103,7 +103,7 @@ HH resolutions:
 	11 00000800  848x 480@60
 ```
 
-- external-player:
+### external-player:
 
    external-player option allows to change the player used by miraclecast. Is a wrapper that receives the params avaliable on miraclecast. You can create yours and play stream as you want. See an example wrapping vlc
 
