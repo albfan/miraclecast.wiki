@@ -6,6 +6,10 @@
 
     sudo apt install cmake libglib2.0-dev libudev-dev libsystemd-dev libreadline-dev check 
 
+### For Ubuntu 20.04, assuming you're using the `cmake` build option below
+
+    sudo apt install cmake libglib2.0-dev libudev-dev libsystemd-dev libreadline-dev check libtool
+
 References:
 
 1. No package `glib-2.0` found - https://unix.stackexchange.com/questions/182156/gentoo-no-package-glib-2-0-found/303618#303618
