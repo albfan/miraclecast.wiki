@@ -66,4 +66,4 @@ You have a series of options to build miraclecast. Each one is feature complete 
 
 - Install step may require root privileges. This is commonly solved using `sudo`
 
-- dbus policy is needed to expose dbus interfaces. This is read on '/etc' normally but you can modify it with: `--syconfdir` on autotools and meson or `-DSYSCONFDIR` on cmake
+- dbus policy is needed to expose dbus interfaces. This is read on '/etc' normally but you can modify it with: `--sysconfdir` on autotools and meson or `-DSYSCONFDIR` on cmake
