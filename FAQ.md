@@ -7,6 +7,7 @@
 * Why bother, there's chromecast out there: [Miracast vs Chromecast](#miracast-vs-chromecast)
 * Is miraclecast compatible with Windows: [Microsoft OS support](#microsoft-os-support)
 * No service avaliable: [Install dbus policy](#install-dbus-policy)
+* Keep wifi running, use external wifi usb dongle: [#using-usb-dongle]
 
 #### Does my hardware supports miraclecast requirements:
 
@@ -111,3 +112,29 @@ Windows support is still a WIP. You can find PR on [#136](https://github.com/alb
 You need to copy the dbus policy res/org.freedesktop.miracle.conf to /etc/dbus-1/system.d/ to expose miraclecast dbus service.
 
 See all buildsystems will do this for you in the install phase (i.e. sudo make install, sudo ninja install)
+
+### Using USB dongle
+
+there's a know drawback on miraclecast. It do not allow to run simultaneously wifi and wifi direct (See #75). If you have two wifi network devices you can run both at same time. Supposing you use NetworkManager for network management:
+
+```
+nmcli device set wlan0 managed yes
+nmcli device set wlan1 managed no
+```
+
+The interface not managed by your network manager will be used by miraclecast
+
+- Run miraclecast on lazy manage mode:
+
+```
+sudo miracle-wifid --lazy-managed
+```
+
+then on `miracle-*ctl` you can choose what link to use:
+
+```
+sudo miracle-sinkctl
+list
+set-managed 3 yes
+run 3
+```
