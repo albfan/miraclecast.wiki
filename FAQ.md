@@ -7,7 +7,7 @@
 * Why bother, there's chromecast out there: [Miracast vs Chromecast](#miracast-vs-chromecast)
 * Is miraclecast compatible with Windows: [Microsoft OS support](#microsoft-os-support)
 * No service avaliable: [Install dbus policy](#install-dbus-policy)
-* Keep wifi running, use external wifi usb dongle: [#using-usb-dongle]
+* Keep wifi running, use external wifi usb dongle: [Using USB dongle](#using-usb-dongle)
 
 #### Does my hardware supports miraclecast requirements:
 
