@@ -115,7 +115,7 @@ See all buildsystems will do this for you in the install phase (i.e. sudo make i
 
 ### Using USB dongle
 
-there's a know drawback on miraclecast. It do not allow to run simultaneously wifi and wifi direct (See #75). If you have two wifi network devices you can run both at same time. Supposing you use NetworkManager for network management:
+there's a know drawback on miraclecast. It do not allow to run simultaneously wifi and wifi direct (See https://github.com/albfan/miraclecast/issues/75). If you have two wifi network devices you can run both at same time. Supposing you use NetworkManager for network management:
 
 ```
 nmcli device set wlan0 managed yes
