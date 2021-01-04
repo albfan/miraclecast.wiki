@@ -113,6 +113,10 @@ You need to copy the dbus policy res/org.freedesktop.miracle.conf to /etc/dbus-1
 
 See all buildsystems will do this for you in the install phase (i.e. sudo make install, sudo ninja install)
 
+after install dbus daemon needs to be reloaded. You can do restarting the system or without restart with this command:
+
+    dbus-send --system --type=method_call --dest=org.freedesktop.DBus / org.freedesktop.DBus.ReloadConfig
+
 ### Using USB dongle
 
 there's a know drawback on miraclecast. It do not allow to run simultaneously wifi and wifi direct (See https://github.com/albfan/miraclecast/issues/75). If you have two wifi network devices you can run both at same time. Supposing you use NetworkManager for network management:
