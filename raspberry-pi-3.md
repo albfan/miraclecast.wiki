@@ -4,7 +4,7 @@
 
 ## Install
 
-There's a ready to go image on [raspberry pi image](https://drive.google.com/open?id=0B6La7AoEnzRBQy04S0ZBMXF2R28)
+There's a ready to go image on [raspberry pi image](https://drive.google.com/file/d/0B6La7AoEnzRBQy04S0ZBMXF2R28/view?usp=sharing&resourcekey=0-zkxna3WLVzrgJTaI_HHSOA)
 
 To install you need to write it to an sdcard:
 
