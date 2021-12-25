@@ -28,7 +28,7 @@ You have a series of options to build miraclecast. Each one is feature complete 
     $ cd build
     $ ../autogen.sh g --prefix=/usr
     $ make
-    $ make install
+    $ sudo make install
 > See `g` option is for debug compilation Use `c` for optimized compilation
 
 ### cmake:
