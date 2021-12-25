@@ -4,7 +4,7 @@
 
 ### For Ubuntu 18.04, assuming you're using the `cmake` build option below
 
-    sudo apt install cmake libglib2.0-dev libudev-dev libsystemd-dev libreadline-dev check 
+    sudo apt install cmake libglib2.0-dev libudev-dev libsystemd-dev libreadline-dev check libtool autoconf
 
 ### For Ubuntu 20.04, assuming you're using the `cmake` build option below
 
