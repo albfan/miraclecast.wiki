@@ -1,7 +1,7 @@
 * My setup didn't work, how can I send info about my system? [Log for support](#log-for-support)
 * What dependencies are required for ubuntu? [Ubuntu requirements](#ubuntu-requirements)
 * Is my hardware supported? [Checking hardware](#does-my-hardware-supports-miraclecast-requirements)
-* Is all software installe? [Checking software](#do-i-have-all-needed-sofware-installed)
+* Is all software installe? [Checking software](#do-i-have-all-needed-software-installed)
 * How to run on a raspberry pi? [raspberry pi instructions](#raspberry-pi-instructions)
 * Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy): [bring down wifi interfaces](#bring-down-wifi-interfaces)
 * Why bother, there's chromecast out there: [Miracast vs Chromecast](#miracast-vs-chromecast)
