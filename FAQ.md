@@ -18,7 +18,6 @@ Check it running [res/test-hardware-capabilities.sh](https://github.com/albfan/m
 After install miraclecast, you can configure viewer in different ways, see [config external player](https://github.com/albfan/miraclecast/wiki/miracle-sinkctl#external-player) but default basic viewer is a gstreamer python plugin. It needs gstreamer plugins installed. You can check with [test-viewer.sh](https://github.com/albfan/miraclecast/blob/master/res/test-viewer.sh):
 
 ```
-cd res
 ./test-viewer.sh 
 
 testing plugins required:
