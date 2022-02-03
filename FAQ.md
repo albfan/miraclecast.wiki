@@ -15,7 +15,7 @@ Check it running [res/test-hardware-capabilities.sh](https://github.com/albfan/m
 
 #### Do I have all needed software installed:
 
-After install miraclecast, you can configure viewer in different ways, but default basic viewer is a gstreamer python plugin. It needs gstreamer plugins installed. You can check with:
+After install miraclecast, you can configure viewer in different ways, see [config external player](sinkctl#external-player) but default basic viewer is a gstreamer python plugin. It needs gstreamer plugins installed. You can check with [test-viewer.sh](https://github.com/albfan/miraclecast/blob/master/res/test-viewer.sh):
 
 ```
 cd res
