@@ -13,7 +13,7 @@
 
 Check it running [res/test-hardware-capabilities.sh](https://github.com/albfan/miraclecast/blob/master/res/test-hardware-capabilities.sh)
 
-#### Do I have all the software needed installed:
+#### Do I have all needed software installed:
 
 After install miraclecast, you can configure viewer in different ways, but default basic viewer is a gstreamer python plugin. It needs gstreamer plugins installed. You can check with:
 
