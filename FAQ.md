@@ -1,7 +1,7 @@
-* Is my device supported? [Does my hardware supports miraclecast requirements](#Does-my-hardware-supports-miraclecast-requirements)
 * My setup didn't work, how can I send info about my system? [Log for support](#log-for-support)
 * What dependencies are required for ubuntu? [Ubuntu requirements](#ubuntu-requirements)
 * Is my hardware supported? [Checking hardware](#does-my-hardware-supports-miraclecast-requirements)
+* Is all software installe? [Checking software](#do-i-have-all-needed-sofware-installed)
 * How to run on a raspberry pi? [raspberry pi instructions](#raspberry-pi-instructions)
 * Failed to create interface p2p-dev-wlan0: -16 (Device or resource busy): [bring down wifi interfaces](#bring-down-wifi-interfaces)
 * Why bother, there's chromecast out there: [Miracast vs Chromecast](#miracast-vs-chromecast)
@@ -12,6 +12,27 @@
 #### Does my hardware supports miraclecast requirements:
 
 Check it running [res/test-hardware-capabilities.sh](https://github.com/albfan/miraclecast/blob/master/res/test-hardware-capabilities.sh)
+
+#### Do I have all the software needed installed:
+
+After install miraclecast, you can configure viewer in different ways, but default basic viewer is a gstreamer python plugin. It needs gstreamer plugins installed. You can check with:
+
+```
+cd res
+./test-viewer.sh 
+
+testing plugins required:
+
+test udpsrc... (passed)
+test rtpjitterbuffer... (passed)
+test rtpmp2tdepay... (passed)
+test tsdemux... (passed)
+test h264parse... (passed)
+test avdec_h264... (passed)
+test autovideosink... (passed)
+
+everything installed
+```
 
 #### Log for support
 
