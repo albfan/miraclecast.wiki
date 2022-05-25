@@ -109,7 +109,7 @@ HH resolutions:
 
         RUN="vlc rtp://@:$PORT"
 
-    https://github.com/albfan/miraclecast/blob/master/res/miracle-vlc#L66
+https://github.com/albfan/miraclecast/blob/master/res/miracle-vlc#L66
 
 
 ### Using ffplay as external player for miracle-sinkctl
