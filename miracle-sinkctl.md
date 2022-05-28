@@ -113,7 +113,7 @@ https://github.com/albfan/miraclecast/blob/master/res/miracle-vlc#L66
 
 ### extend request protocol
 
-Some implementations extend miracast protocol (see [Microsoft](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-wfdpe/9ac9b0a4-0a94-483d-a8bf-cd7bfea99be0)) Through miraclecast ini file you can extend protocol to provide extra parameters needed:
+Some implementations extend miracast protocol (see [Microsoft extension](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-wfdpe/9ac9b0a4-0a94-483d-a8bf-cd7bfea99be0)) Through miraclecast ini file you can extend protocol to provide extra parameters needed:
 
 ```
 [sinkctl]
