@@ -111,6 +111,16 @@ HH resolutions:
 
 https://github.com/albfan/miraclecast/blob/master/res/miracle-vlc#L66
 
+### extend request protocol
+
+Some implementations extend miracast protocol (see Microsoft) Through miraclecast ini file you can extend protocol to provide extra parameters needed:
+
+```
+[sinkctl]
+extends.<key>=<value>
+```
+
+https://github.com/albfan/miraclecast/blob/master/res/sinkctl.protocol-extension.example
 
 ### Using ffplay as external player for miracle-sinkctl
 
