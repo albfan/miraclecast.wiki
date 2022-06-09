@@ -8,7 +8,7 @@ Take note that miraclecast daemon and controllers needs to run under super user 
 
 ## Honored files
 
-- `~/.miraclecastrc`
+- `~/.miraclecast`
 - `.config/miraclecastrc`
 
 ## Options and sections
