@@ -32,11 +32,17 @@ Control a dedicated local sink via MiracleCast.
 
 You need to sum them in hex, so to support only 5 first resolutions CEA 
 
-    01+02+08+10=1F
+    01+02+04+08+10=1F
 
 e.g:
 
     miracle-sinkctl --res 1F,00,00
+
+If you need to support only 1920x1080@25 CEA
+
+e.g:
+
+   miracle-sinkctl --res 1000,00,00 
 
 ```
 $ miracle-sinkctl --help-res
