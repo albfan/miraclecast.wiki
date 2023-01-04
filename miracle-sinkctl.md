@@ -129,21 +129,3 @@ extends.<key>=<value>
 example:
 
 https://github.com/albfan/miraclecast/blob/master/res/sinkctl.protocol-extension.example
-
-### Using ffplay as external player for miracle-sinkctl
-
-If you provide an alternative command using the `external-player` option, it will replace a call to `gst-player` (see [launch_player() in sinkctl.c](https://github.com/albfan/miraclecast/blob/master/src/ctl/sinkctl.c#L422)). Hence, if you don't want `gst-player` to be run when a source is connecting, you can provide a command which does nothing. A clean way of doing so is calling `/bin/true`:
-
-```
-$ sudo miracle-sinkctl --external-player true
-```
-
-Unless you supplied additional configuration options, the incoming RTP video stream can be received from local UDP port 1991. If you have `ffmpeg` installed, you should have as well `ffplay`. This tool seems to be more tolerant to stream errors than `gst-player` and opens a GUI window that you can double-click to go fullscreen. Furthermore, it offers useful options to tune latency vs. stability. The following command will run `ffplay` with reasonable constant latency:
-
-```
-$ ffplay -probesize 512 -sync ext rtp://127.0.0.1:1991
-```
-
-The `-sync ext` option tells `ffplay` to ignore the stream data for setting its masterclock, which keeps the latency constant. However, if your wireless link is poor in terms of jitter, this may cause glitches which are particularly painful when listening to music. If you omit this option, `ffplay` will wait for late input data, effectively increasing its buffer. This reduces the chance of subsequent glitches, but will increase the latency with each buffer underrun. If you want to increase the latency from the beginning, you can play with larger values for `-probesize` (see [ffplay documentation](https://ffmpeg.org/ffplay.html)). If your wireless link is good, you can also try to reduce the value. However, while small values for `-probesize` offer low latency, they limit the amount of data to determine the stream contents, so it can happen that `ffplay` doesn't detect the video part and starts audio-only. In this case, you may close the GUI window and try again.
-
-If you want to run `ffplay` in fullscreen from the beginning, you can add the option `-fs`.
