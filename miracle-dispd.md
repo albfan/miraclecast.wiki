@@ -1,4 +1,4 @@
-This is from WIP source PR:
+***NOTE***: This is from WIP source PR
 
 Runs as a DBus activated systemd service to provides WiFi-Display source side functionalities
 * Wait for peers appearing and check the role(s) they play (source and/or sink)
