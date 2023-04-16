@@ -6,7 +6,11 @@ miracast specification is implemented on miraclecast by:
 - [[miracle-sinkctl]]: Is a controller connected to `miracle-wifid` which selects interface to use and manage RSTP communication, program to play audio/video screening and UIBC (input on source from sink) interaction.
 - [[miracle-wifictl]]: Is a controller connected to `miracle-wifid` to use miraclecast as source (implementation not finished) 
 - [[miracle-gst]] and [[gstplayer]]: Players for streamed video
-- [[miracle-uibcctl]]: Is a controller runned in parallel with `gstplayer` to send input events
+- [[miracle-uibcctl]]: Is a controller runned in parallel with `gstplayer` to send input events (from UIBC)
+- [[miracled]]: Is a general daemon, not implementes yet
+- [[miracle-dhcp]]: Controls the IP assigment on wifi direct
+- [[miracle-gst]]: The basic stream player provided based on gstreamer
+- [[miracle-omxplayer]]: An example to use omxplayer as player
 
 ## WIP:
 
