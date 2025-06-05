@@ -4,7 +4,7 @@
 
 Miracast is a specification that defines how one device can share video and audio directly to other miracast aware devices
 
-It is based on Wifi-Direct, local network between two or more devices without AP (access point) in the middle, and RTP to share the streaming, controlled by RTSP. A precise explain here (https://stackoverflow.com/a/4303565/848072)
+It is based on Wifi-Direct, local network between two or more devices without AP (access point) in the middle, and RTP to share the streaming, controlled by RTSP. A precise explanation here (https://stackoverflow.com/a/4303565/848072)
 
 ## Specifications
 
