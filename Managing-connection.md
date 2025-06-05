@@ -1,4 +1,4 @@
-#Managing connection
+# Managing connection
 
 Miraclecast manages p2p connection, but that should be delegated on connections manager
 
