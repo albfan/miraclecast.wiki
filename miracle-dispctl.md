@@ -1,6 +1,6 @@
 ***NOTE***: This is from WIP source PR
 
-A front-end to control `miracle-wifid` and `miracle-dispd` your used to project screen and audio to WiFi-Display sink, eg. TV, miracast dongle or `miracle-sinkctl`.
+A front-end to control `miracle-wifid` and `miracle-dispd` you used to project screen and audio to WiFi-Display sink, eg. TV, miracast dongle or `miracle-sinkctl`.
 
 Here is a example how you project your screen
 ```
@@ -15,7 +15,7 @@ Help Options:
 
 Application Options:
   -i, --interface=WNIC name                   name of wireless network interface
-  -w, --wfd-subelems=device info subelems     device infomation.  default: 000600001c4400c8
+  -w, --wfd-subelems=device info subelems     device infomartion.  default: 000600001c4400c8
   -p, --peer-mac=peer MAC                     MAC address of target peer
   -x, --authority=display authority           authority to capture from display. default: XAUTHORITY environment variable
   -d, --display=display name                  display name.	default: DISPLAY environment variable
