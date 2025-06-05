@@ -10,7 +10,7 @@ miracle-sinkctl [OPTIONS...] ...
 
 Control a dedicated local sink via MiracleCast.
   -h --help                      Show this help
-     --help-commands             Show avaliable commands
+     --help-commands             Show available commands
      --version                   Show package version
      --log-level <lvl>           Maximum level for log messages
      --log-journal-level <lvl>   Maximum level for journal log messages
@@ -24,11 +24,11 @@ Control a dedicated local sink via MiracleCast.
                                     default CEA  0000001F
                                     default VESA 00000003
                                     default HH   00000000
-     --help-res                  Shows avaliable values for res
+     --help-res                  Shows available values for res
 
 ```
 
-### Detail of resolutions avaliable
+### Detail of resolutions available
 
 You need to sum them in hex, so to support only 5 first resolutions CEA 
 
@@ -111,7 +111,7 @@ HH resolutions:
 
 ### external-player:
 
-   external-player option allows to change the player used by miraclecast. Is a wrapper that receives the params avaliable on miraclecast. You can create yours and play stream as you want. See an example wrapping vlc
+   external-player option allows to change the player used by miraclecast. Is a wrapper that receives the params available on miraclecast. You can create yours and play stream as you want. See an example wrapping vlc
 
         RUN="vlc rtp://@:$PORT"
 
